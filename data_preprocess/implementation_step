@@ -1,0 +1,11 @@
+1. construct_seq_data.py (general/specific)
+for the cluster method, run select_dbscan_params.py to determine the dbscan parameters
+(Optional) run analyze_sequence_overlap.py to analyze the sequence overlapping scenarios for different sequence sample methods
+2. generate_shared_negatives.py (general/specific): generate the same negative samples for different sequence sample methods (general/specific)
+3. For step1 model fine-tuning, because the dataset is so big, so we sample 20000 users to fine-tune it.
+Run sample_shared_users_and prompts.py
+(Optional) analyze_sampled_user_domains.py: check the user distributions in different domains
+4. train_llm_phase_1.py
+5. build_instructions.py (specific)
+6. extract_user_representations.py
+7.
